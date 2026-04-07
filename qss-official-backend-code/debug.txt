@@ -1,0 +1,5 @@
+# postgresql
+docker exec -it postgresql psql -U giftrec -d giftrec
+# chat
+curl -N -H "Accept: text/event-stream" \
+  "http://127.0.0.1:8000/chat/process_conversation?uuid=b0335906-cc3f-4463-8608-32a8eefacd15&query=hello"
